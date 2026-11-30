@@ -148,7 +148,6 @@ function renderHero(d) {
               <div class="w-3 h-3 rounded-full bg-error/80"></div>
               <div class="w-3 h-3 rounded-full bg-tertiary/80"></div>
               <div class="w-3 h-3 rounded-full bg-primary"></div>
-              <span class="font-label-mono-sm text-xs text-on-surface-variant ml-2">profile: ganesan-r</span>
             </div>
             <span class="px-space-xs py-0.5 rounded bg-primary/15 border border-primary/30 text-primary font-label-mono-sm text-[11px] font-semibold">MCA</span>
           </div>
