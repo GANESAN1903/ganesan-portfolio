@@ -135,16 +135,6 @@ function renderHero(d) {
             <span>View Projects</span>
             <span class="material-symbols-outlined text-lg">arrow_downward</span>
           </a>
-          <a href="mailto:${esc(d.email)}"
-             class="inline-flex items-center gap-space-xs px-space-lg py-3 rounded-xl bg-surface-container-high border border-outline-variant text-on-surface font-headline-md text-sm font-semibold shadow-sm transition-all hover:bg-surface-bright hover:border-primary/40 hover:text-primary">
-            <span>Contact Me</span>
-            <span class="material-symbols-outlined text-lg">mail</span>
-          </a>
-          <a href="${esc(d.linkedin)}" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center justify-center p-3 rounded-xl bg-surface-container border border-outline-variant/60 text-on-surface-variant hover:text-primary hover:border-primary/40 hover:bg-surface-container-high transition-colors"
-             title="LinkedIn Profile">
-            <span class="material-symbols-outlined text-xl">open_in_new</span>
-          </a>
         </div>
       </div>
 
