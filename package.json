@@ -1,0 +1,10 @@
+{
+  "name": "ganesan-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for GANESAN R",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "GANESAN R"
+}

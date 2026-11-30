@@ -1,0 +1,37 @@
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+  main > :first-child { margin-top: 0 !important; }
+  main > :last-child  { margin-bottom: 0 !important; }
+}
+
+::-webkit-scrollbar { display: none; }
+
+/* Smooth scrolling and offset for fixed header */
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 5rem; }
+
+/* Active nav link */
+nav a[aria-current="page"] {
+  background-color: rgba(255,141,77,0.1);
+  color: #ff8d4d;
+  border: 1px solid rgba(255,141,77,0.3);
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+/* Print */
+@media print {
+  @page { margin: 1.2cm; size: A4; }
+  html, body { background: #fff !important; color: #111 !important; font-size: 11pt !important; }
+  header, footer { display: none !important; }
+  main { padding-top: 0 !important; background: #fff !important; }
+  section { break-inside: avoid; padding: 0.5rem 0 !important; }
+  * { box-shadow: none !important; }
+  a { color: #111 !important; text-decoration: underline !important; }
+}

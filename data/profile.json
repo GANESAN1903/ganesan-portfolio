@@ -1,0 +1,103 @@
+{
+  "name": "GANESAN R",
+  "phone": "9940892339",
+  "address": "AMMAPALAYAM,TIRUPPUR - 641652",
+  "linkedin": "https://www.linkedin.com/in/ganesan1903/",
+  "email": "ganesanr.1903@gmail.com",
+  "github": "https://github.com/GANESAN1903",
+  "careerObjective": "To obtain a position in a progressive organization where I can apply my skills, expand my knowledge, and contribute effectively to the team's success while achieving personal and professional growth.",
+  "education": [
+    {
+      "course": "Master of Computer Applications",
+      "institution": "Karpagam Academy of Higher Education",
+      "years": "2025-2027",
+      "scoreLabel": "CGPA",
+      "score": "8.4"
+    },
+    {
+      "course": "Bachelor of Commerce in Information Technology",
+      "institution": "Dr.N.G.P Arts and Science College",
+      "years": "2022-2025",
+      "scoreLabel": "CGPA",
+      "score": "7.2"
+    },
+    {
+      "course": "Higher Secondary Education",
+      "institution": "Sri Ramakrishna Vidyalaya Matric Higher Secondary School",
+      "years": "2021-2022",
+      "scoreLabel": "PERCENTAGE",
+      "score": "83"
+    },
+    {
+      "course": "Secondary Education",
+      "institution": "Sri Ramakrishna Vidyalaya Matric Higher Secondary School",
+      "years": "2019-2020",
+      "scoreLabel": "PERCENTAGE",
+      "score": "62"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Job-Connect",
+      "date": "APRIL 2026",
+      "year": "2026",
+      "description": "A real-time job portal to browse, apply, and track applications.",
+      "abstract": "Connects candidates with top companies via a modern dashboard featuring live job listings and application tracking"
+    },
+    {
+      "title": "CSR Impact on Tata's Brand Reputation",
+      "date": "MAY 2025",
+      "year": "2025",
+      "description": "How Tata Group's CSR shapes public perception and brand value.",
+      "abstract": "Links CSR activities to brand reputation, showing how social initiatives drive consumer trust and long-term brand equity"
+    },
+    {
+      "title": "Bank Application Management System",
+      "date": "DEC 2025",
+      "year": "2025",
+      "github": "https://github.com/GANESAN1903",
+      "description": "A full-stack web application for managing banking operations and customer applications.",
+      "abstract": "Developed a full-stack banking application with frontend, backend, and database integration to streamline customer application management."
+    }
+  ],
+  "internships": [
+    {
+      "jobTitle": "Web Development Intern",
+      "companyName": "LITZ TECH, Coimbatore",
+      "dates": "MAY 2024",
+      "abstract": "Gained practical web development skills through hands-on internship training, including building and deploying web applications."
+    },
+    {
+      "jobTitle": "Data Analytics Intern",
+      "companyName": "Vizweb Solutions, Tirupur",
+      "dates": "June 2026 – October 2026",
+      "abstract": "Strengthened Python and data analytics skills through hands-on training, including cleaning datasets, performing exploratory analysis, and building visualisations with Pandas and Matplotlib."
+    }
+  ],
+  "certifications": [
+    "PC Hardware and Networking (Dr.N.G.P Arts and Science)",
+    "Cybersecurity Threats (LinkedIn Learning)",
+    "Computer Components and Peripheral (LinkedIn Learning)",
+    "Certified in Full Stack Web Development (Profenna Technologies)"
+  ],
+  "technicalSkills": [
+    "JAVA",
+    "HTML",
+    "DBMS",
+    "C Programming",
+    "JavaScript",
+    "CSS",
+    "BootStrap",
+    "MySQL",
+    "SpringBoot"
+  ],
+  "softSkills": [
+    "Adaptability",
+    "Problem Solving",
+    "Team Work",
+    "Time Management",
+    "Communication",
+    "Positive Attitude"
+  ],
+  "declaration": "I hereby declare that all the Information provided above is accurate to the best of my Knowledge"
+}
