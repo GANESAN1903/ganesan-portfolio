@@ -174,15 +174,15 @@ function renderHero(d) {
             </div>
             <div class="text-tertiary pl-3 flex items-center gap-1.5">
               <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-              <span>JAVA • SpringBoot • MySQL • DBMS</span>
+              <span>JAVA • SpringBoot • SpringMVC • Microservices</span>
             </div>
             <div class="text-tertiary pl-3 flex items-center gap-1.5">
               <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-              <span>HTML • CSS • JavaScript • BootStrap</span>
+              <span>HTML • CSS • JavaScript • React • BootStrap</span>
             </div>
             <div class="text-primary-fixed-dim pl-3 flex items-center gap-1.5">
               <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
-              <span>C Programming</span>
+              <span>MySQL • Oracle DB • PostgreSQL • REST API</span>
             </div>
             <div class="text-on-surface-variant/70 pl-3">
               <span>MCA Student — Karpagam Academy, 2025–2027</span>
@@ -312,22 +312,22 @@ function renderTechnicalSkills(skills) {
   const groups = [
     {
       icon: "terminal", iconClass: "bg-primary/15 border-primary/30 text-primary",
-      title: "Languages", foot: "Core Programming",
-      items: skills.filter(s => ["JAVA","C Programming","JavaScript"].includes(s))
+      title: "Backend",
+      items: skills.filter(s => ["JAVA","C Programming","SpringMVC","Spring Security","REST API","Microservices","Maven","Debugging"].includes(s))
     },
     {
       icon: "hub", iconClass: "bg-surface-bright border-outline-variant text-tertiary",
-      title: "Frontend", foot: "Web Development",
-      items: skills.filter(s => ["HTML","CSS","BootStrap"].includes(s))
+      title: "Frontend",
+      items: skills.filter(s => ["HTML","CSS","JavaScript","BootStrap","React"].includes(s))
     },
     {
       icon: "database", iconClass: "bg-primary/15 border-primary/30 text-primary",
-      title: "Database", foot: "Data & Persistence",
-      items: skills.filter(s => ["MySQL","DBMS"].includes(s))
+      title: "Database",
+      items: skills.filter(s => ["MySQL","DBMS","Oracle DB","PostgreSQL"].includes(s))
     },
     {
       icon: "build", iconClass: "bg-surface-bright border-outline-variant text-tertiary",
-      title: "Frameworks", foot: "Backend Stack",
+      title: "Frameworks",
       items: skills.filter(s => ["SpringBoot"].includes(s))
     }
   ];
@@ -345,9 +345,6 @@ function renderTechnicalSkills(skills) {
               <span>${esc(s)}</span>
             </li>`).join("")}
         </ul>
-      </div>
-      <div class="mt-space-lg pt-space-sm border-t border-surface-container-high">
-        <span class="font-label-mono-sm text-xs text-primary font-medium">${g.foot}</span>
       </div>
     </div>
   `).join("");
